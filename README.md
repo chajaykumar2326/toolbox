@@ -19,7 +19,7 @@ A set of beginner-friendly AI projects built in Python that run fully offline on
 - Answers limited to the document, to reduce made-up replies
 
 ## Screenshot
-![Chatbot screenshot](<img width="914" height="405" alt="Screenshot 2026-12-19 190536" src="https://github.com/user-attachments/assets/5d93a78f-67c9-429a-b97c-0f69263438e7" />
+![Chatbot screenshot](<img width="914" height="405" alt="Screenshot 2026-12-19 190536" src="https://github.com/user-attachments/assets/e98bddc5-82ac-4686-ad55-264747c02a91" />
 )
 
 ## How to run
