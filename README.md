@@ -19,8 +19,7 @@ A set of beginner-friendly AI projects built in Python that run fully offline on
 - Answers limited to the document, to reduce made-up replies
 
 ## Screenshot
-![Chatbot screenshot](<img width="914" height="405" alt="Screenshot 2026-12-19 190536" src="https://github.com/user-attachments/assets/62ae5a37-cfec-4796-baee-fbc458a8e014" />
-)
+![Chatbot screenshot](<img width="914" height="405" alt="Screenshot 2026-12-19 190536" src="https://github.com/user-attachments/assets/1369a9d5-32aa-4c3b-8c49-da607b875e81" />)
 
 ## How to run
 1. Install Python and Ollama
